@@ -1,0 +1,13 @@
+PADARIA NACIONAL — RESTAURAÇÃO VISUAL
+
+Abra index.html em um navegador para ver a página. O fundo usa uma cópia H.264
+MP4 convertida do IMG_4902.mov do backup para ser reproduzida pelo navegador;
+o MOV original também foi preservado em assets. O logotipo veio do backup.
+
+O backup não guardava os links originais dos botões. Configurei destinos
+públicos correspondentes: WhatsApp, pedido próprio, iFood, Google Maps e o
+e-mail público para Comercial/Eventos. Edite assets/links.js se algum endereço
+precisar ser trocado.
+
+O vídeo está silenciado, em loop e configurado para reprodução inline em
+celulares.
